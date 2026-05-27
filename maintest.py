@@ -3,7 +3,7 @@ import google.generativeai as genai
 
 # --- API Key Setup ---
 # This is the key you provided and we confirmed it works.
-genai.configure(api_key="AIzaSyBtRMsdkUHW_GThFyLtJoW4Zz3owbxp2so")
+genai.configure(api_key="")
 
 # --- Expert Personas ---
 PERSONAS = {
